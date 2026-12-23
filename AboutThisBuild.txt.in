@@ -1,0 +1,23 @@
+Version: ${GIT_DESCRIBE}
+Branch: ${GIT_BRANCH}
+Commit: ${GIT_COMMIT}
+Commit date: ${GIT_COMMIT_DATE}
+Compiler: ${COMPILER_INFO}
+Processor: ${PROC_LABEL}
+System: ${SYSTEM}
+Bit depth: ${PROC_BIT_DEPTH}
+Gtkmm: ${GTKMM_VERSION}
+Lensfun: ${LENSFUN_VERSION}
+Exiv2: ${EXIV2_VERSION}
+LCMS2: ${LCMS_VERSION_INFO}
+LibRaw: ${ART_LIBRAW_VERSION_INFO}
+OpenColorIO: ${ART_OCIO_VERSION_INFO}
+CTL interpreter: ${ART_CTL_VERSION_INFO}
+Vulkan: ${ART_VULKAN_VERSION_INFO}
+Build type: ${BUILD_TYPE}
+Build flags: ${CXX_FLAGS}
+Link flags: ${LFLAGS}
+OpenMP support: ${OPTION_OMP}
+Mi-malloc: ${ART_MIMALLOC_VERSION_INFO}
+Build OS: ${BUILDINFO_OS}
+Build date: ${BUILDINFO_DATE}
