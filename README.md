@@ -7,3 +7,4 @@ trading a bit of customization and control over various processing parameters fo
 while still maintaining the power and quality of RawTherapee.
 
 For more information about ART, please visit [its webpage](https://artraweditor.github.io).
+and yeah dontjudge me i am still a minor as per of 2026
